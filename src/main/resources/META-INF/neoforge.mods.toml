@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="copycatscrashfix"
+version="1.0.0"
+displayName="Copycats+ Crash Fix"
+description='''Fixes IllegalStateException ("Unexpected value: ...") in CopycatBoardBlock when deploying or rotating Create schematics and contraptions. Companion fix for Copycats+ 3.0.11 on NeoForge 1.21.1.'''
+
+[[dependencies.copycatscrashfix]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.copycatscrashfix]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.copycatscrashfix]]
+    modId="copycats"
+    type="required"
+    versionRange="[3.0.11,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mixins]]
+config="copycatscrashfix.mixins.json"

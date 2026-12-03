@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.feks.copycatscrashfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CopycatBoardBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
