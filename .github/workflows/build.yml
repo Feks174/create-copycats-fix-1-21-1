@@ -36,5 +36,5 @@ jobs:
       - name: Upload jar
         uses: actions/upload-artifact@v4
         with:
-          name: copycatscrashfix-1.0.0
+          name: copycatscrashfix-1.0.1
           path: build/libs/*.jar
